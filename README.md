@@ -39,3 +39,11 @@ The original ZIPs are unchanged. Pending-test notes inside predate the in-game t
 [技术指南](WEAPON-REPLACEMENT.md) · [研究报告](RESEARCH.md) · [基线](VALIDATED-BASELINE.md)
 
 参考 / Reference: [Su-30SM Special Weapon Replacement by AnonXY](https://www.nexusmods.com/acecombat8wingsoftheve/mods/297). 仅用于技术对照，未分发第三方原包。Used for comparison only. The original mod is excluded.
+
+## 许可范围
+
+以提交 `006de4a0f5a960134752afbb520df1fa5513febd` 为界，此后由 Tenryu0 新增且独立享有版权的原创内容适用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC)。第 2 条排除 Anthropic 等指定主体，并保留独立用户为自身目的选择工具的权利。此前版本、上游代码、第三方贡献、游戏资源及其原有授权保持不变。
+
+## License scope
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC) applies to new original contributions solely owned by Tenryu0 introduced after commit `006de4a0f5a960134752afbb520df1fa5513febd`. Section 2 excludes Anthropic and other defined parties while preserving independent users’ choice of tools for their own purposes. Prior versions, upstream code, third-party contributions and game assets retain their existing terms.
